@@ -1,0 +1,3168 @@
+{
+  "date": "2026-12-17",
+  "time": "02:47",
+  "total_stocks": 24,
+  "summary": {
+    "strong_buys": 0,
+    "buys": 7,
+    "neutrals": 16,
+    "sells": 0,
+    "errors": 1
+  },
+  "top_momentum": [
+    {
+      "ticker": "GAIL.NS",
+      "name": "GAIL (India) Limited",
+      "sector": "Utilities",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 61.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 60.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.23,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 63.7
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 191.94,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 190.2,
+        "r1": 193.75,
+        "r2": 200.85,
+        "s1": 183.1,
+        "s2": 179.55,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 9.753124,
+        "pb": 1.2725011,
+        "dividend_yield": 2.95,
+        "analyst_target": 204.06667,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1231249342464
+      },
+      "news": {
+        "ticker": "GAIL.NS",
+        "headlines": [
+          "GAIL Dividend 2026: Board Meeting on 16 December for FY27 Interim Payout; Stock Gains 16% in 3 Months - Kotak Neo",
+          "GAIL (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "GAIL India interim dividend FY27 Rs 5 per share declared - Kalkine India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit",
+            "gain"
+          ],
+          "negative": []
+        },
+        "news_summary": "GAIL Dividend 2026: Board Meeting on 16 December for FY27 Interim Payout; Stock Gains 16% in 3 Months - Kotak Neo. GAIL (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. GAIL India interim dividend FY27 Rs 5 per share declared - Kalkine India",
+        "fetched_at": "2026-12-17T02:47:52.288970"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:46.168007",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "INFY.NS",
+      "name": "Infosys Limited",
+      "sector": "Technology",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 60.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 73.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.98,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 53.7
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 1174.69,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 1171.73,
+        "r1": 1179.37,
+        "r2": 1194.63,
+        "s1": 1156.47,
+        "s2": 1148.83,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 14.931816,
+        "pb": 4.6875987,
+        "dividend_yield": 4.47,
+        "analyst_target": 1193.8536,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 4568334729216
+      },
+      "news": {
+        "ticker": "INFY.NS",
+        "headlines": [
+          "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore. Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest",
+        "fetched_at": "2026-12-17T02:47:53.638772"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:41.779129",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "BPCL.NS",
+      "name": "Bharat Petroleum Corporation Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.89,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 59.0
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 300.82,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 299.37,
+        "r1": 303.53,
+        "r2": 306.07,
+        "s1": 296.83,
+        "s2": 292.67,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 8.032721,
+        "pb": 1.2510792,
+        "dividend_yield": 6.64,
+        "analyst_target": 334.09677,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1288753119232
+      },
+      "news": {
+        "ticker": "BPCL.NS",
+        "headlines": [
+          "Bharat Petroleum Corporation Ltd. Share Price Live Today - CNBC TV18",
+          "BPCL Share Price - Upstox",
+          "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Bharat Petroleum Corporation Ltd. Share Price Live Today - CNBC TV18. BPCL Share Price - Upstox. BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard",
+        "fetched_at": "2026-12-17T02:47:54.975285"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:45.371317",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "IOC.NS",
+      "name": "Indian Oil Corporation Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.1,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 54.2
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 144.62,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 145.93,
+        "r1": 147.27,
+        "r2": 148.48,
+        "s1": 144.72,
+        "s2": 143.38,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 4.0910134,
+        "pb": 0.84419036,
+        "dividend_yield": 2.23,
+        "analyst_target": 158.87097,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 2018489925632
+      },
+      "news": {
+        "ticker": "IOC.NS",
+        "headlines": [
+          "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox",
+          "Indian Oil Corporation Limited (IOC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "Indian Oil Corporation Stock: Trading, Earnings and Momentum - Kalkine India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox. Indian Oil Corporation Limited (IOC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada. Indian Oil Corporation Stock: Trading, Earnings and Momentum - Kalkine India",
+        "fetched_at": "2026-12-17T02:47:56.338057"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:47.002631",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "TATACAP.NS",
+      "name": "Tata Capital Limited",
+      "sector": "Financial Services",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 42.0,
+        "event": 70.0,
+        "fundamental": 83.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.37,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 49.5
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 339.72,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 337.67,
+        "r1": 340.08,
+        "r2": 342.12,
+        "s1": 335.63,
+        "s2": 333.22,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 23.916134,
+        "pb": 2.9164753,
+        "dividend_yield": 0.17,
+        "analyst_target": 401.53333,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1418917052416
+      },
+      "news": {
+        "ticker": "TATACAP.NS",
+        "headlines": [
+          "Tata Capital Q2 Results: Net Profit Jumps 51% Year On Year As Income Grows 24% And Asset Quality Remains Stable - Kotak Neo",
+          "Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart - Upstox",
+          "Tata Capital Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Tata Capital Q2 Results: Net Profit Jumps 51% Year On Year As Income Grows 24% And Asset Quality Remains Stable - Kotak Neo. Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart - Upstox. Tata Capital Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+        "fetched_at": "2026-12-17T02:47:57.669321"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:50.299195",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "GAIL.NS",
+      "name": "GAIL (India) Limited",
+      "sector": "Utilities",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 61.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 60.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.23,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 63.7
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 191.94,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 190.2,
+        "r1": 193.75,
+        "r2": 200.85,
+        "s1": 183.1,
+        "s2": 179.55,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 9.753124,
+        "pb": 1.2725011,
+        "dividend_yield": 2.95,
+        "analyst_target": 204.06667,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1231249342464
+      },
+      "news": {
+        "ticker": "GAIL.NS",
+        "headlines": [
+          "GAIL Dividend 2026: Board Meeting on 16 December for FY27 Interim Payout; Stock Gains 16% in 3 Months - Kotak Neo",
+          "GAIL (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "GAIL India interim dividend FY27 Rs 5 per share declared - Kalkine India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit",
+            "gain"
+          ],
+          "negative": []
+        },
+        "news_summary": "GAIL Dividend 2026: Board Meeting on 16 December for FY27 Interim Payout; Stock Gains 16% in 3 Months - Kotak Neo. GAIL (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. GAIL India interim dividend FY27 Rs 5 per share declared - Kalkine India",
+        "fetched_at": "2026-12-17T02:47:52.288970"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:46.168007",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "INFY.NS",
+      "name": "Infosys Limited",
+      "sector": "Technology",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 60.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 73.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.98,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 53.7
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 1174.69,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 1171.73,
+        "r1": 1179.37,
+        "r2": 1194.63,
+        "s1": 1156.47,
+        "s2": 1148.83,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 14.931816,
+        "pb": 4.6875987,
+        "dividend_yield": 4.47,
+        "analyst_target": 1193.8536,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 4568334729216
+      },
+      "news": {
+        "ticker": "INFY.NS",
+        "headlines": [
+          "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore. Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest",
+        "fetched_at": "2026-12-17T02:47:53.638772"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:41.779129",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "BPCL.NS",
+      "name": "Bharat Petroleum Corporation Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.89,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 59.0
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 300.82,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 299.37,
+        "r1": 303.53,
+        "r2": 306.07,
+        "s1": 296.83,
+        "s2": 292.67,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 8.032721,
+        "pb": 1.2510792,
+        "dividend_yield": 6.64,
+        "analyst_target": 334.09677,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1288753119232
+      },
+      "news": {
+        "ticker": "BPCL.NS",
+        "headlines": [
+          "Bharat Petroleum Corporation Ltd. Share Price Live Today - CNBC TV18",
+          "BPCL Share Price - Upstox",
+          "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Bharat Petroleum Corporation Ltd. Share Price Live Today - CNBC TV18. BPCL Share Price - Upstox. BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard",
+        "fetched_at": "2026-12-17T02:47:54.975285"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:45.371317",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "IOC.NS",
+      "name": "Indian Oil Corporation Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.1,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 54.2
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 144.62,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 145.93,
+        "r1": 147.27,
+        "r2": 148.48,
+        "s1": 144.72,
+        "s2": 143.38,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 4.0910134,
+        "pb": 0.84419036,
+        "dividend_yield": 2.23,
+        "analyst_target": 158.87097,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 2018489925632
+      },
+      "news": {
+        "ticker": "IOC.NS",
+        "headlines": [
+          "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox",
+          "Indian Oil Corporation Limited (IOC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "Indian Oil Corporation Stock: Trading, Earnings and Momentum - Kalkine India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox. Indian Oil Corporation Limited (IOC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada. Indian Oil Corporation Stock: Trading, Earnings and Momentum - Kalkine India",
+        "fetched_at": "2026-12-17T02:47:56.338057"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:47.002631",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "TATACAP.NS",
+      "name": "Tata Capital Limited",
+      "sector": "Financial Services",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 42.0,
+        "event": 70.0,
+        "fundamental": 83.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.37,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 49.5
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 339.72,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 337.67,
+        "r1": 340.08,
+        "r2": 342.12,
+        "s1": 335.63,
+        "s2": 333.22,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 23.916134,
+        "pb": 2.9164753,
+        "dividend_yield": 0.17,
+        "analyst_target": 401.53333,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1418917052416
+      },
+      "news": {
+        "ticker": "TATACAP.NS",
+        "headlines": [
+          "Tata Capital Q2 Results: Net Profit Jumps 51% Year On Year As Income Grows 24% And Asset Quality Remains Stable - Kotak Neo",
+          "Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart - Upstox",
+          "Tata Capital Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Tata Capital Q2 Results: Net Profit Jumps 51% Year On Year As Income Grows 24% And Asset Quality Remains Stable - Kotak Neo. Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart - Upstox. Tata Capital Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+        "fetched_at": "2026-12-17T02:47:57.669321"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:50.299195",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    }
+  ],
+  "avoid": [],
+  "all_results": [
+    {
+      "ticker": "GAIL.NS",
+      "name": "GAIL (India) Limited",
+      "sector": "Utilities",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 61.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 60.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.23,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 63.7
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 191.94,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 190.2,
+        "r1": 193.75,
+        "r2": 200.85,
+        "s1": 183.1,
+        "s2": 179.55,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 9.753124,
+        "pb": 1.2725011,
+        "dividend_yield": 2.95,
+        "analyst_target": 204.06667,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1231249342464
+      },
+      "news": {
+        "ticker": "GAIL.NS",
+        "headlines": [
+          "GAIL Dividend 2026: Board Meeting on 16 December for FY27 Interim Payout; Stock Gains 16% in 3 Months - Kotak Neo",
+          "GAIL (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "GAIL India interim dividend FY27 Rs 5 per share declared - Kalkine India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit",
+            "gain"
+          ],
+          "negative": []
+        },
+        "news_summary": "GAIL Dividend 2026: Board Meeting on 16 December for FY27 Interim Payout; Stock Gains 16% in 3 Months - Kotak Neo. GAIL (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. GAIL India interim dividend FY27 Rs 5 per share declared - Kalkine India",
+        "fetched_at": "2026-12-17T02:47:52.288970"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:46.168007",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "INFY.NS",
+      "name": "Infosys Limited",
+      "sector": "Technology",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 60.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 73.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.98,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 53.7
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 1174.69,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 1171.73,
+        "r1": 1179.37,
+        "r2": 1194.63,
+        "s1": 1156.47,
+        "s2": 1148.83,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 14.931816,
+        "pb": 4.6875987,
+        "dividend_yield": 4.47,
+        "analyst_target": 1193.8536,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 4568334729216
+      },
+      "news": {
+        "ticker": "INFY.NS",
+        "headlines": [
+          "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore. Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest",
+        "fetched_at": "2026-12-17T02:47:53.638772"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:41.779129",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "BPCL.NS",
+      "name": "Bharat Petroleum Corporation Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.89,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 59.0
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 300.82,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 299.37,
+        "r1": 303.53,
+        "r2": 306.07,
+        "s1": 296.83,
+        "s2": 292.67,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 8.032721,
+        "pb": 1.2510792,
+        "dividend_yield": 6.64,
+        "analyst_target": 334.09677,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1288753119232
+      },
+      "news": {
+        "ticker": "BPCL.NS",
+        "headlines": [
+          "Bharat Petroleum Corporation Ltd. Share Price Live Today - CNBC TV18",
+          "BPCL Share Price - Upstox",
+          "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Bharat Petroleum Corporation Ltd. Share Price Live Today - CNBC TV18. BPCL Share Price - Upstox. BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard",
+        "fetched_at": "2026-12-17T02:47:54.975285"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:45.371317",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "IOC.NS",
+      "name": "Indian Oil Corporation Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.1,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 54.2
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 144.62,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 145.93,
+        "r1": 147.27,
+        "r2": 148.48,
+        "s1": 144.72,
+        "s2": 143.38,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 4.0910134,
+        "pb": 0.84419036,
+        "dividend_yield": 2.23,
+        "analyst_target": 158.87097,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 2018489925632
+      },
+      "news": {
+        "ticker": "IOC.NS",
+        "headlines": [
+          "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox",
+          "Indian Oil Corporation Limited (IOC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "Indian Oil Corporation Stock: Trading, Earnings and Momentum - Kalkine India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox. Indian Oil Corporation Limited (IOC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada. Indian Oil Corporation Stock: Trading, Earnings and Momentum - Kalkine India",
+        "fetched_at": "2026-12-17T02:47:56.338057"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:47.002631",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "TATACAP.NS",
+      "name": "Tata Capital Limited",
+      "sector": "Financial Services",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 59.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 42.0,
+        "event": 70.0,
+        "fundamental": 83.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.37,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 49.5
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 339.72,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 337.67,
+        "r1": 340.08,
+        "r2": 342.12,
+        "s1": 335.63,
+        "s2": 333.22,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 23.916134,
+        "pb": 2.9164753,
+        "dividend_yield": 0.17,
+        "analyst_target": 401.53333,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 1418917052416
+      },
+      "news": {
+        "ticker": "TATACAP.NS",
+        "headlines": [
+          "Tata Capital Q2 Results: Net Profit Jumps 51% Year On Year As Income Grows 24% And Asset Quality Remains Stable - Kotak Neo",
+          "Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart - Upstox",
+          "Tata Capital Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Tata Capital Q2 Results: Net Profit Jumps 51% Year On Year As Income Grows 24% And Asset Quality Remains Stable - Kotak Neo. Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart - Upstox. Tata Capital Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+        "fetched_at": "2026-12-17T02:47:57.669321"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:50.299195",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "name": "HDFC Bank Limited",
+      "sector": "Financial Services",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 58.6,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 50.0,
+        "fundamental": 83.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.57,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 62.3
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 845.29,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 878.2,
+        "r1": 882.3,
+        "r2": 890.4,
+        "s1": 870.1,
+        "s2": 866.0,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 19.213116,
+        "pb": 2.226224,
+        "dividend_yield": 1.49,
+        "analyst_target": 972.95,
+        "recommendation": "strong_buy",
+        "earnings_date": null,
+        "market_cap": 13567277400064
+      },
+      "news": {
+        "ticker": "HDFCBANK.NS",
+        "headlines": [
+          "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "HDFC Bank Market Capitalisation Reclaims \u20b913 Lakh Crore After \u20b92.38 Lakh Crore Addition in 15 Sessions - Kotak Neo",
+          "HDFC Bank Limited (NSE:HDFCBANK) Grants 1,24,040 Options and 3,040 RSUs - Kalkine India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada. HDFC Bank Market Capitalisation Reclaims \u20b913 Lakh Crore After \u20b92.38 Lakh Crore Addition in 15 Sessions - Kotak Neo. HDFC Bank Limited (NSE:HDFCBANK) Grants 1,24,040 Options and 3,040 RSUs - Kalkine India",
+        "fetched_at": "2026-12-17T02:47:58.986024"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:46.606417",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "NCC.NS",
+      "name": "NCC Limited",
+      "sector": "Industrials",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "BUY",
+      "composite_score": 58.6,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 50.0,
+        "fundamental": 83.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.4,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 51.5
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 124.85,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 118.79,
+        "r1": 119.88,
+        "r2": 121.46,
+        "s1": 117.21,
+        "s2": 116.12,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 10.130922,
+        "pb": 0.90970266,
+        "dividend_yield": 1.86,
+        "analyst_target": 173.7,
+        "recommendation": "none",
+        "earnings_date": null,
+        "market_cap": 73847316480
+      },
+      "news": {
+        "ticker": "NCC.NS",
+        "headlines": [
+          "NCC Ltd shares soar 6.5% on securing order worth \u20b91,286 crore from HGCL; check details - Upstox",
+          "NCC shares rise 5% on securing \u20b91,286 crore road project order in Telangana - Business Standard",
+          "NCC Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "order"
+          ],
+          "negative": []
+        },
+        "news_summary": "NCC Ltd shares soar 6.5% on securing order worth \u20b91,286 crore from HGCL; check details - Upstox. NCC shares rise 5% on securing \u20b91,286 crore road project order in Telangana - Business Standard. NCC Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+        "fetched_at": "2026-12-17T02:48:00.348555"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:48.922641",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever Limited",
+      "sector": "Consumer Defensive",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 57.9,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 58.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.43,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 58.8
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 2137.24,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 2184.03,
+        "r1": 2197.87,
+        "r2": 2215.73,
+        "s1": 2166.17,
+        "s2": 2152.33,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 48.29041,
+        "pb": 10.469516,
+        "dividend_yield": 1.88,
+        "analyst_target": 2236.5144,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 5110360965120
+      },
+      "news": {
+        "ticker": "HINDUNILVR.NS",
+        "headlines": [
+          "HUL Share Price Today, HUL Stock Price Live NSE/BSE Updates - The Economic Times",
+          "Hindustan Unilever Limited (HINDUNILVR.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "Hindustan Unilever Limited (HUL): A Century of Growth & Innovation - Kotak Neo"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "growth"
+          ],
+          "negative": []
+        },
+        "news_summary": "HUL Share Price Today, HUL Stock Price Live NSE/BSE Updates - The Economic Times. Hindustan Unilever Limited (HINDUNILVR.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada. Hindustan Unilever Limited (HUL): A Century of Growth & Innovation - Kotak Neo",
+        "fetched_at": "2026-12-17T02:48:01.560483"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:42.737438",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "name": "ICICI Bank Limited",
+      "sector": "Financial Services",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 57.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 50.0,
+        "fundamental": 73.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.62,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 51.9
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 1627.18,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 1668.57,
+        "r1": 1681.93,
+        "r2": 1696.37,
+        "s1": 1654.13,
+        "s2": 1640.77,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 20.057718,
+        "pb": 3.0013468,
+        "dividend_yield": 0.72,
+        "analyst_target": 1792.878,
+        "recommendation": "strong_buy",
+        "earnings_date": null,
+        "market_cap": 11738860748800
+      },
+      "news": {
+        "ticker": "ICICIBANK.NS",
+        "headlines": [
+          "ICICI Bank Limited announced the pricing of USD 60 million Senior Unsecured Floating Rate Notes - Nasdaq",
+          "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank - Kotak Neo",
+          "ICICI Bank Ltd (ICICIBANK) Share Price Today, Live Chart and News - TechGraph"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "ICICI Bank Limited announced the pricing of USD 60 million Senior Unsecured Floating Rate Notes - Nasdaq. ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank - Kotak Neo. ICICI Bank Ltd (ICICIBANK) Share Price Today, Live Chart and News - TechGraph",
+        "fetched_at": "2026-12-17T02:48:02.868087"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:42.230058",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "DIVISLAB.NS",
+      "name": "Divi's Laboratories Limited",
+      "sector": "Healthcare",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 56.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 48.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.86,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 73.8
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 12121.2,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 12890.67,
+        "r1": 12979.33,
+        "r2": 13038.67,
+        "s1": 12831.33,
+        "s2": 12742.67,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 99.43975,
+        "pb": 18.572775,
+        "dividend_yield": 0.23,
+        "analyst_target": 11222.321,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 3345435066368
+      },
+      "news": {
+        "ticker": "DIVISLAB.NS",
+        "headlines": [
+          "Divi's Laboratories Ltd (DIVISLAB) Share Price Today, Live Chart and News - TechGraph",
+          "Divi's Labs rallies 3%, market cap nears \u20b92 trillion; what's driving stock? - Business Standard",
+          "Divi\u2019s Labs Q1 FY27 Results Aug 1: Profit, Revenue Growth Expected; Tariff Outlook - NiftyTrader"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit",
+            "growth"
+          ],
+          "negative": []
+        },
+        "news_summary": "Divi's Laboratories Ltd (DIVISLAB) Share Price Today, Live Chart and News - TechGraph. Divi's Labs rallies 3%, market cap nears \u20b92 trillion; what's driving stock? - Business Standard. Divi\u2019s Labs Q1 FY27 Results Aug 1: Profit, Revenue Growth Expected; Tariff Outlook - NiftyTrader",
+        "fetched_at": "2026-12-17T02:48:04.081202"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:44.008117",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "IRFC.NS",
+      "name": "Indian Railway Finance Corporation Limited",
+      "sector": "Financial Services",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 56.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 42.0,
+        "event": 50.0,
+        "fundamental": 83.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.72,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 44.5
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 80.1,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 78.3,
+        "r1": 78.97,
+        "r2": 79.87,
+        "s1": 77.4,
+        "s2": 76.73,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 13.643617,
+        "pb": 1.6586553,
+        "dividend_yield": 2.82,
+        "analyst_target": 60.0,
+        "recommendation": "none",
+        "earnings_date": null,
+        "market_cap": 1005621477376
+      },
+      "news": {
+        "ticker": "IRFC.NS",
+        "headlines": [
+          "Indian Railway Finance Corporation Receives Official NSE Fine Waiver Approval - scanx.trade",
+          "IRFC Q2 FY27 Results: Railway Financier Reports Higher Profit, Zero NPAs And Record Net Worth of \u20b960,573 Crore - Kotak Neo",
+          "Fair Value called IRFC\u2019s 49% decline two years in advance By Investing.com - Investing.com India"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Indian Railway Finance Corporation Receives Official NSE Fine Waiver Approval - scanx.trade. IRFC Q2 FY27 Results: Railway Financier Reports Higher Profit, Zero NPAs And Record Net Worth of \u20b960,573 Crore - Kotak Neo. Fair Value called IRFC\u2019s 49% decline two years in advance By Investing.com - Investing.com India",
+        "fetched_at": "2026-12-17T02:48:05.387508"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:44.496014",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "MARUTI.NS",
+      "name": "Maruti Suzuki India Limited",
+      "sector": "Consumer Cyclical",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 55.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 42.0,
+        "event": 70.0,
+        "fundamental": 58.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.55,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 42.3
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 13436.0,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 13700.33,
+        "r1": 13800.67,
+        "r2": 13948.33,
+        "s1": 13552.67,
+        "s2": 13452.33,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 31.788328,
+        "pb": 3.9226205,
+        "dividend_yield": 1.03,
+        "analyst_target": 14647.947,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 4275874824192
+      },
+      "news": {
+        "ticker": "MARUTI.NS",
+        "headlines": [
+          "Maruti Suzuki India (NSE:MARUTI) Announces January 2027 Price Increase on Select Models - Kalkine India",
+          "Maruti, M&M, Hero Moto, Eicher rally up to 5%; what's driving auto stocks? - Business Standard",
+          "Maruti Suzuki shares jump 5%, M&M, Tata Motors, Eicher Motors rally as Nifty Auto surges 2.6% - Moneycontrol.com",
+          "HDFC Bank, Maruti among 10 stocks with fresh \u2018buy\u2019 calls offering up to 36% upside "
+        ],
+        "sources": [
+          "Google News",
+          "Economic Times"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "surge",
+            "buy"
+          ],
+          "negative": []
+        },
+        "news_summary": "Maruti Suzuki India (NSE:MARUTI) Announces January 2027 Price Increase on Select Models - Kalkine India. Maruti, M&M, Hero Moto, Eicher rally up to 5%; what's driving auto stocks? - Business Standard. Maruti Suzuki shares jump 5%, M&M, Tata Motors, Eicher Motors rally as Nifty Auto surges 2.6% - Moneycontrol.com",
+        "fetched_at": "2026-12-17T02:48:06.750075"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building",
+        "Analyst consensus: BUY"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:43.194158",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "RAJESHEXPO.NS",
+      "name": "Rajesh Exports Limited",
+      "sector": "Consumer Cyclical",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 53.9,
+      "scores": {
+        "technical": 57.0,
+        "volume": 38.0,
+        "event": 50.0,
+        "fundamental": 75.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.37,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 7.1
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 43.38,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 39.34,
+        "r1": 39.92,
+        "r2": 40.98,
+        "s1": 38.28,
+        "s2": 37.7,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 12.787582,
+        "pb": 0.06722848,
+        "dividend_yield": 0.0,
+        "analyst_target": null,
+        "recommendation": "none",
+        "earnings_date": null,
+        "market_cap": 11553522688
+      },
+      "news": {
+        "ticker": "RAJESHEXPO.NS",
+        "headlines": [
+          "Rajesh Exports Hits Lower Circuit After SEBI Bars Firm Over \u20b915.15 Lakh Crore Revenue Fraud - Kotak Neo",
+          "Rajesh Exports shares hit 5% lower circuit after ED conducted searches in multiple locations - Upstox",
+          "Three filings, three share counts: Rajesh Exports disclosures show inconsistencies across regulatory... - Moneycontrol.com"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Rajesh Exports Hits Lower Circuit After SEBI Bars Firm Over \u20b915.15 Lakh Crore Revenue Fraud - Kotak Neo. Rajesh Exports shares hit 5% lower circuit after ED conducted searches in multiple locations - Upstox. Three filings, three share counts: Rajesh Exports disclosures show inconsistencies across regulatory... - Moneycontrol.com",
+        "fetched_at": "2026-12-17T02:48:08.125412"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:49.453540",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "TCS.NS",
+      "name": "Tata Consultancy Services Limited",
+      "sector": "Technology",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 53.8,
+      "scores": {
+        "technical": 43.0,
+        "volume": 52.0,
+        "event": 70.0,
+        "fundamental": 73.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "weakening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 1.09,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 63.6
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 2569.54,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 2633.17,
+        "r1": 2668.63,
+        "r2": 2707.27,
+        "s1": 2594.53,
+        "s2": 2559.07,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 17.959484,
+        "pb": 7.7907586,
+        "dividend_yield": 1.83,
+        "analyst_target": 2420.2683,
+        "recommendation": "buy",
+        "earnings_date": null,
+        "market_cap": 9269902573568
+      },
+      "news": {
+        "ticker": "TCS.NS",
+        "headlines": [
+          "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
+          "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list "
+        ],
+        "sources": [
+          "Google News",
+          "Economic Times"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore. TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade. Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "fetched_at": "2026-12-17T02:48:09.375053"
+      },
+      "reasons": [
+        "Analyst consensus: BUY"
+      ],
+      "risks": [
+        "MACD weakening \u2014 momentum fading"
+      ],
+      "analyzed_at": "2026-12-17T02:47:41.377392",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "name": "Reliance Industries Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 53.1,
+      "scores": {
+        "technical": 57.0,
+        "volume": 30.0,
+        "event": 50.0,
+        "fundamental": 83.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.69,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 3.6
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 1318.04,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 1277.07,
+        "r1": 1283.83,
+        "r2": 1296.67,
+        "s1": 1264.23,
+        "s2": 1257.47,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 20.468801,
+        "pb": 1.776718,
+        "dividend_yield": 0.47,
+        "analyst_target": 1607.576,
+        "recommendation": "strong_buy",
+        "earnings_date": null,
+        "market_cap": 16780265259008
+      },
+      "news": {
+        "ticker": "RELIANCE.NS",
+        "headlines": [
+          "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart - Upstox",
+          "Reliance Industries Share Price Gains as RIL Agrees to Pay \u20b916,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo",
+          "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook",
+          "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes "
+        ],
+        "sources": [
+          "Google News",
+          "Economic Times"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "gain"
+          ],
+          "negative": []
+        },
+        "news_summary": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart - Upstox. Reliance Industries Share Price Gains as RIL Agrees to Pay \u20b916,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo. Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook",
+        "fetched_at": "2026-12-17T02:48:10.708416"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:40.888709",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "JIOFIN.NS",
+      "name": "Jio Financial Services Limited",
+      "sector": "Financial Services",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 52.4,
+      "scores": {
+        "technical": 57.0,
+        "volume": 42.0,
+        "event": 50.0,
+        "fundamental": 58.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.83,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 30.5
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 217.89,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 212.65,
+        "r1": 214.3,
+        "r2": 216.15,
+        "s1": 210.8,
+        "s2": 209.15,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 80.05703,
+        "pb": 1.0845155,
+        "dividend_yield": 0.28,
+        "analyst_target": 286.5,
+        "recommendation": "none",
+        "earnings_date": null,
+        "market_cap": 1442928918528
+      },
+      "news": {
+        "ticker": "JIOFIN.NS",
+        "headlines": [
+          "Jio Financial Services Q2 Results FY27: Total Income Reaches \u20b91,699 Crore, But Consolidated Profit Declines To \u20b9340 Crore - Kotak Neo",
+          "Jio Financial Services Share Price - Live Coverage - India Infoline",
+          "Jio Financial Services Ltd spurts 0.28%, up for five straight sessions - Business Standard"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Jio Financial Services Q2 Results FY27: Total Income Reaches \u20b91,699 Crore, But Consolidated Profit Declines To \u20b9340 Crore - Kotak Neo. Jio Financial Services Share Price - Live Coverage - India Infoline. Jio Financial Services Ltd spurts 0.28%, up for five straight sessions - Business Standard",
+        "fetched_at": "2026-12-17T02:48:11.970292"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:47.472264",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "DMART.NS",
+      "name": "Avenue Supermarts Limited",
+      "sector": "Consumer Defensive",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 52.2,
+      "scores": {
+        "technical": 57.0,
+        "volume": 52.0,
+        "event": 50.0,
+        "fundamental": 40.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.71,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 51.4
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 3511.68,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 3492.63,
+        "r1": 3539.07,
+        "r2": 3600.73,
+        "s1": 3430.97,
+        "s2": 3384.53,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 74.39024,
+        "pb": 8.842082,
+        "dividend_yield": 0.0,
+        "analyst_target": 3843.697,
+        "recommendation": "hold",
+        "earnings_date": null,
+        "market_cap": 2307956146176
+      },
+      "news": {
+        "ticker": "DMART.NS",
+        "headlines": [
+          "Avenue Supermarts Share Price - Live NSE: DMART Stock Price & Chart - Upstox",
+          "Avenue Supermarts DMART Opens 523rd Store in Surat Gujarat - Kalkine India",
+          "Avenue Supermarts Shares Rise On Strong Q4 Revenue, Store Count 500 - Kotak Neo"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Avenue Supermarts Share Price - Live NSE: DMART Stock Price & Chart - Upstox. Avenue Supermarts DMART Opens 523rd Store in Surat Gujarat - Kalkine India. Avenue Supermarts Shares Rise On Strong Q4 Revenue, Store Count 500 - Kotak Neo",
+        "fetched_at": "2026-12-17T02:48:13.310702"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:52.288819",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "LTFOODS.NS",
+      "name": "LT Foods Limited",
+      "sector": "Consumer Defensive",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 50.8,
+      "scores": {
+        "technical": 43.0,
+        "volume": 52.0,
+        "event": 50.0,
+        "fundamental": 73.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "weakening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.2,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 68.0
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 414.89,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 429.57,
+        "r1": 440.68,
+        "r2": 449.82,
+        "s1": 420.43,
+        "s2": 409.32,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 22.802752,
+        "pb": 3.054863,
+        "dividend_yield": 0.93,
+        "analyst_target": 500.0,
+        "recommendation": "none",
+        "earnings_date": null,
+        "market_cap": 149735473152
+      },
+      "news": {
+        "ticker": "LTFOODS.NS",
+        "headlines": [
+          "Why stocks of rice exporters LT Foods, KRBL jumped up to 13% on Monday? - Business Standard",
+          "LTFOODS Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+          "LT Foods Limited (NSE:LTFOODS) Looks Like A Good Stock, And It's Going Ex-Dividend Soon - Simply Wall St"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Why stocks of rice exporters LT Foods, KRBL jumped up to 13% on Monday? - Business Standard. LTFOODS Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView. LT Foods Limited (NSE:LTFOODS) Looks Like A Good Stock, And It's Going Ex-Dividend Soon - Simply Wall St",
+        "fetched_at": "2026-12-17T02:48:14.605323"
+      },
+      "reasons": [],
+      "risks": [
+        "MACD weakening \u2014 momentum fading"
+      ],
+      "analyzed_at": "2026-12-17T02:47:47.974458",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "TMPV.NS",
+      "name": "Tata Motors Passenger Vehicles Limited",
+      "sector": "Consumer Cyclical",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 50.0,
+      "scores": {
+        "technical": 43.0,
+        "volume": 52.0,
+        "event": 50.0,
+        "fundamental": 68.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "weakening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.64,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 58.8
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 264.73,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 262.25,
+        "r1": 264.7,
+        "r2": 267.8,
+        "s1": 259.15,
+        "s2": 256.7,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": null,
+        "pb": 0.9018145,
+        "dividend_yield": 1.15,
+        "analyst_target": 304.8846,
+        "recommendation": "hold",
+        "earnings_date": null,
+        "market_cap": 948199948288
+      },
+      "news": {
+        "ticker": "TMPV.NS",
+        "headlines": [
+          "Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for a new vehicle manufacturing unit in Sanand - Howl.Link",
+          "Tata Motors Stock Analysis: How to Read Volume, Support and Resistance Levels - The Indian Awaaz",
+          "Tata Motors PV shares plunge 9% after Q2 results; brokerages cut target - Business Standard"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": [
+            "plunge"
+          ]
+        },
+        "news_summary": "Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for a new vehicle manufacturing unit in Sanand - Howl.Link. Tata Motors Stock Analysis: How to Read Volume, Support and Resistance Levels - The Indian Awaaz. Tata Motors PV shares plunge 9% after Q2 results; brokerages cut target - Business Standard",
+        "fetched_at": "2026-12-17T02:48:15.898791"
+      },
+      "reasons": [],
+      "risks": [
+        "MACD weakening \u2014 momentum fading"
+      ],
+      "analyzed_at": "2026-12-17T02:47:50.909238",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "ADANIENT.NS",
+      "name": "Adani Enterprises Limited",
+      "sector": "Energy",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 47.9,
+      "scores": {
+        "technical": 57.0,
+        "volume": 30.0,
+        "event": 50.0,
+        "fundamental": 48.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.78,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 27.0
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 2581.18,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 2459.33,
+        "r1": 2475.67,
+        "r2": 2506.63,
+        "s1": 2428.37,
+        "s2": 2412.03,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 51.671284,
+        "pb": 3.3413193,
+        "dividend_yield": 0.05,
+        "analyst_target": 3332.6667,
+        "recommendation": "strong_buy",
+        "earnings_date": null,
+        "market_cap": 3281288167424
+      },
+      "news": {
+        "ticker": "ADANIENT.NS",
+        "headlines": [
+          "Weekly Recap: Rs 15,000 crore share sale draws bids and copper wire debut - TradingView",
+          "Augmont Enterprises Ltd (AUGMONT) Share Price - Business Today",
+          "Adani Enterprises (NSEI:ADANIENT) Stock Forecast & Analyst Predictions - Simply Wall St"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [],
+          "negative": []
+        },
+        "news_summary": "Weekly Recap: Rs 15,000 crore share sale draws bids and copper wire debut - TradingView. Augmont Enterprises Ltd (AUGMONT) Share Price - Business Today. Adani Enterprises (NSEI:ADANIENT) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "fetched_at": "2026-12-17T02:48:17.242288"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:44.907993",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "MHRIL.NS",
+      "name": "Mahindra Holidays & Resorts India Limited",
+      "sector": "Consumer Cyclical",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 46.7,
+      "scores": {
+        "technical": 57.0,
+        "volume": 30.0,
+        "event": 50.0,
+        "fundamental": 40.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "strengthening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.16,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 20.9
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 190.86,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 186.07,
+        "r1": 187.73,
+        "r2": 189.76,
+        "s1": 184.04,
+        "s2": 182.38,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 67.853485,
+        "pb": 4.717808,
+        "dividend_yield": 0.0,
+        "analyst_target": 275.0,
+        "recommendation": "none",
+        "earnings_date": null,
+        "market_cap": 37358608384
+      },
+      "news": {
+        "ticker": "MHRIL.NS",
+        "headlines": [
+          "U P Hotels Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "Mahindra Holidays (NSE:MHRIL): Did It Win a Rs 9.78 Cr GST Demand Dropped? - Kalkine India",
+          "Mahindra Holidays & Resorts India Ltd Share Price Today NSE/BSE Charts - Alice Blue"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": [
+            "drop"
+          ]
+        },
+        "news_summary": "U P Hotels Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. Mahindra Holidays (NSE:MHRIL): Did It Win a Rs 9.78 Cr GST Demand Dropped? - Kalkine India. Mahindra Holidays & Resorts India Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+        "fetched_at": "2026-12-17T02:48:18.603843"
+      },
+      "reasons": [
+        "MACD histogram expanding \u2014 momentum building"
+      ],
+      "risks": [],
+      "analyzed_at": "2026-12-17T02:47:48.283951",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "GOLDBEES.NS",
+      "name": "Nippon India ETF Gold BeES",
+      "sector": "Unknown",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 44.9,
+      "scores": {
+        "technical": 43.0,
+        "volume": 42.0,
+        "event": 50.0,
+        "fundamental": 50.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "weakening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.46,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 38.1
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 105.77,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 103.36,
+        "r1": 103.69,
+        "r2": 104.0,
+        "s1": 103.05,
+        "s2": 102.72,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": null,
+        "pb": null,
+        "dividend_yield": 0,
+        "analyst_target": null,
+        "recommendation": "none",
+        "earnings_date": null,
+        "market_cap": 0
+      },
+      "news": {
+        "ticker": "GOLDBEES.NS",
+        "headlines": [
+          "Nippon Silver ETF Share Price Gains Nearly 4% as Silver Rallies Ahead of US Jobs Data and Fed Decision - Kotak Neo",
+          "Gold, Silver in focus: Tech analyst decodes charts of Gold, Silver ETFs - Business Standard",
+          "PC Jeweller, Vodafone Idea, Gold ETFs in Focus Today - HDFC Sky"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "gain"
+          ],
+          "negative": []
+        },
+        "news_summary": "Nippon Silver ETF Share Price Gains Nearly 4% as Silver Rallies Ahead of US Jobs Data and Fed Decision - Kotak Neo. Gold, Silver in focus: Tech analyst decodes charts of Gold, Silver ETFs - Business Standard. PC Jeweller, Vodafone Idea, Gold ETFs in Focus Today - HDFC Sky",
+        "fetched_at": "2026-12-17T02:48:19.829937"
+      },
+      "reasons": [],
+      "risks": [
+        "MACD weakening \u2014 momentum fading"
+      ],
+      "analyzed_at": "2026-12-17T02:47:45.660158",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    },
+    {
+      "ticker": "APOLLOHOSP.NS",
+      "name": "Apollo Hospitals Enterprise Limited",
+      "sector": "Healthcare",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_1w": NaN,
+      "change_1m": NaN,
+      "signal": "NEUTRAL",
+      "composite_score": 44.5,
+      "scores": {
+        "technical": 43.0,
+        "volume": 42.0,
+        "event": 50.0,
+        "fundamental": 48.0
+      },
+      "key_indicators": {
+        "rsi": NaN,
+        "rsi_signal": "oversold",
+        "macd_crossover": "weakening",
+        "adx": NaN,
+        "trend_strength": "weak",
+        "supertrend": "bearish",
+        "volume_ratio": 0.77,
+        "obv_trend": "falling",
+        "bb_position": NaN,
+        "stoch_k": NaN,
+        "cmf": NaN,
+        "mfi": 49.8
+      },
+      "price_levels": {
+        "sma_50": NaN,
+        "sma_200": null,
+        "ema_21": 9154.12,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "pivot": 9555.83,
+        "r1": 9660.67,
+        "r2": 9744.83,
+        "s1": 9471.67,
+        "s2": 9366.83,
+        "pct_from_52w_high": NaN
+      },
+      "fundamentals": {
+        "pe": 61.101177,
+        "pb": 12.968404,
+        "dividend_yield": 0.21,
+        "analyst_target": 10058.5,
+        "recommendation": "strong_buy",
+        "earnings_date": null,
+        "market_cap": 1375444008960
+      },
+      "news": {
+        "ticker": "APOLLOHOSP.NS",
+        "headlines": [
+          "Apollo Hospitals Enterprise Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "Credent Connect N Care Ltd (CREDENT) Share Price - Business Today",
+          "Apollo Hospitals Acquires 3.25 Acres in Coimbatore for \u20b9172.25 Crore to Build a Proposed 500-Bed Hospital - Kotak Neo"
+        ],
+        "sources": [
+          "Google News"
+        ],
+        "sentiment_keywords": {
+          "positive": [
+            "profit"
+          ],
+          "negative": []
+        },
+        "news_summary": "Apollo Hospitals Enterprise Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit. Credent Connect N Care Ltd (CREDENT) Share Price - Business Today. Apollo Hospitals Acquires 3.25 Acres in Coimbatore for \u20b9172.25 Crore to Build a Proposed 500-Bed Hospital - Kotak Neo",
+        "fetched_at": "2026-12-17T02:48:21.176535"
+      },
+      "reasons": [],
+      "risks": [
+        "MACD weakening \u2014 momentum fading"
+      ],
+      "analyzed_at": "2026-12-17T02:47:43.526003",
+      "ai_analysis": {
+        "verdict": "HOLD",
+        "confidence": "LOW",
+        "agrees_with_signal": true,
+        "one_liner": "Fallback: Manual review needed (AI unavailable)",
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits.",
+        "key_risk": "Technical failure / No connection to AI",
+        "key_catalyst": "Resolution of connectivity",
+        "news_impact": "NEUTRAL",
+        "time_horizon": "SHORT (1-3 days)",
+        "memory_note": null,
+        "_model": null,
+        "_ai_failed": true,
+        "_errors": [
+          "Groq: GROQ_API_KEY not set",
+          "Gemini: GEMINI_API_KEY not set"
+        ]
+      }
+    }
+  ],
+  "errors": [
+    {
+      "ticker": "SETFGOLD.NS",
+      "error": "Insufficient data"
+    }
+  ],
+  "ai_failed_count": 23
+}
